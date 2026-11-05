@@ -4,6 +4,9 @@ Muse 是 Meta 的个人 AI 智能体，目前只开放美国、加拿大。大�
 
 配套频道（每日 AI 日报、免费资源、行情更新）：**Telegram [@AIShengzhang](https://t.me/AIShengzhang)**，邀请码剩余次数和最新教程先在频道更新。
 
+Telegraph 图文版（TG 内打开更快）：https://telegra.ph/Meta-Muse-%E6%B3%A8%E5%86%8C%E6%95%99%E7%A8%8B%E5%A4%A7%E9%99%86%E5%AE%9E%E6%B5%8B48%E5%B0%8F%E6%97%B6%E9%A2%8610%E4%BA%BFtoken-11-05
+
+
 ## 1. 环境：别进候补名单
 
 用国内网络直接打开 muse.ai/join 注册，大概率进候补名单。进了候补的邮箱基本就废了，换邮箱、用美国网络环境重新打开注册页再来，不要干等通知。
