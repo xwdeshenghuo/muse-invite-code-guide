@@ -44,3 +44,16 @@ Telegraph 图文版（TG 内打开更快）：https://telegra.ph/Meta-Muse-%E6%B
 - 频道机器人：[@aishengzhang_bot](https://t.me/aishengzhang_bot)
 
 *本页为用户实测经验整理，非 Meta / Muse 官方页面，规则以 Muse App 内说明为准。最后更新：2026-11-05*
+
+---
+
+## 🔗 相关
+
+- 👤 矩阵主页：[xwdeshenghuo](https://github.com/xwdeshenghuo) — 五个 Telegram 频道总入口
+- 🎁 [免费游戏总清单 free-games-daily](https://github.com/xwdeshenghuo/free-games-daily)｜频道 [白嫖线报局](https://t.me/FreeLootDailyHub)
+- 🎮 [Epic 清单](https://github.com/xwdeshenghuo/epic-free-games-cn)｜[Steam 清单](https://github.com/xwdeshenghuo/steam-free-games-cn)
+- 🐙 [开源日报 daily-github-rising](https://github.com/xwdeshenghuo/daily-github-rising)｜频道 [开源线报局](https://t.me/OpenSourceBrief)
+- 📖 [Muse 注册教程](https://github.com/xwdeshenghuo/muse-invite-code-guide)｜主频道 [向上生长](https://t.me/AIShengzhang)
+- 💼 [远程岗位 remote-jobs-cn](https://github.com/xwdeshenghuo/remote-jobs-cn)｜频道 [远程工作线报](https://t.me/RemoteJobsDailyHub)
+- 📊 [币圈日报 crypto-daily-cn](https://github.com/xwdeshenghuo/crypto-daily-cn)｜频道 [币圈线报局](https://t.me/CryptoAlphaBrief)
+- 🤖 免费领资料：[@aishengzhang_bot](https://t.me/aishengzhang_bot)
