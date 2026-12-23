@@ -1,3 +1,5 @@
+💬 Invite-code exchange: see pinned issue. AI subscription prices & tools: https://shukaplanet.com
+
 # Meta Muse 注册教程（大陆实测）｜邀请码兑换 + 48 小时领 10 亿 token
 
 Muse 是 Meta 的个人 AI 智能体，目前只开放美国、加拿大。大陆用户注册有三个坑，这份教程一次说清。
