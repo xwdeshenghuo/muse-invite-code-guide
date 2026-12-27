@@ -1,0 +1,8 @@
+name: 报告失效码 / Report expired code
+description: 某个邀请码已无效或用完，报告后自动从接力池剔除
+title: "[失效] XXXXXX"
+labels: ["expired"]
+body:
+  - type: markdown
+    attributes:
+      value: 把标题里的 XXXXXX 换成失效的邀请码即可，提交后自动同步剔除。谢谢反馈。

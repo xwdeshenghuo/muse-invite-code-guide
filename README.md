@@ -1,6 +1,11 @@
-💬 Invite-code exchange: see pinned issue. AI subscription prices & tools: https://shukaplanet.com
+🌐 **邀请码接力网页（免翻 issue，一键复制最新码）**：https://xwdeshenghuo.github.io/muse-invite-code-guide/
 
-# Meta Muse 注册教程（大陆实测）｜邀请码兑换 + 48 小时领 10 亿 token
+💬 Invite-code relay page: https://xwdeshenghuo.github.io/muse-invite-code-guide/ · AI subscription prices & tools: https://shukaplanet.com
+
+# Meta Muse 注册教程（大陆实测）｜邀请码接力 + 48 小时兑换
+
+> 奖励金额与邀请次数以 Muse App 内邀请页条款为准，不同账号可能不同，本文不承诺具体数字。邀请码免费互助，不要向任何人购买。
+
 
 Muse 是 Meta 的个人 AI 智能体，目前只开放美国、加拿大。大陆用户注册有三个坑，这份教程一次说清。
 

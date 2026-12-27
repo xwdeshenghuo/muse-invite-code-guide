@@ -1,0 +1,15 @@
+name: 提交邀请码接力 / Submit invite code
+description: 把你的 Muse 邀请码放进接力池，免费互助
+title: "[互助] 邀请码 XXXXXX — 免费分享"
+labels: ["invite-code"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        把标题里的 XXXXXX 换成你的 6 位邀请码。提交后会自动同步到接力网页。
+        邀请码免费互助，禁止出售；奖励以 Muse App 内条款为准。
+  - type: input
+    id: left
+    attributes:
+      label: 还剩几次（可选，写进标题更好）
+      placeholder: "例如：还剩 20 次"
