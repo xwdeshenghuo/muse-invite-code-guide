@@ -1,0 +1,5 @@
+# Muse Invite Code Relay
+Community free Muse invite codes (one-click copy) and 48-hour redemption guide.
+Not affiliated with Meta. Invite codes are free; never pay for one.
+Codes data: https://xwdeshenghuo.github.io/muse-invite-code-guide/codes.json
+Redeem: Muse app Settings > Redeem referral code, within 48 hours of joining.
