@@ -9,7 +9,7 @@
 
 Muse 是 Meta 的个人 AI 智能体，已在美国、加拿大、香港、日本等多个国家和地区开放（名单持续扩大）。大陆用户注册有三个坑，这份教程一次说清。
 
-配套频道（每日 AI 日报、免费资源、行情更新）：**Telegram [@AIShengzhang](https://t.me/AIShengzhang)**，邀请码剩余次数和最新教程先在频道更新。
+配套频道「AI免费额度雷达」（每日核免费额度与限免到期）：**Telegram [@wzrjjl](https://t.me/wzrjjl)**，邀请码剩余次数和最新教程先在频道更新。
 
 Telegraph 图文版（TG 内打开更快）：https://telegra.ph/Meta-Muse-%E6%B3%A8%E5%86%8C%E6%95%99%E7%A8%8B%E5%A4%A7%E9%99%86%E5%AE%9E%E6%B5%8B48%E5%B0%8F%E6%97%B6%E9%A2%8610%E4%BA%BFtoken-11-05
 
@@ -69,7 +69,7 @@ Telegraph 图文版（TG 内打开更快）：https://telegra.ph/Meta-Muse-%E6%B
 
 ## 更多
 
-- AI 日报、免费提示词、免费额度情报、AI 工具更新：[Telegram 频道 @AIShengzhang](https://t.me/AIShengzhang)
+- AI 免费额度到期提醒、限免情报、AI 工具更新：[Telegram 频道「AI免费额度雷达」@wzrjjl](https://t.me/wzrjjl)
 - 频道机器人：[@aishengzhang_bot](https://t.me/aishengzhang_bot)
 
 *本页为用户实测经验整理，非 Meta / Muse 官方页面，规则以 Muse App 内说明为准。最后更新：2026-11-07*
