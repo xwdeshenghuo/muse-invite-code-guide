@@ -1,6 +1,6 @@
 🌐 **邀请码接力网页（免翻 issue，一键复制最新码）**：https://xwdeshenghuo.github.io/muse-invite-code-guide/
 
-💬 Invite-code relay page: https://xwdeshenghuo.github.io/muse-invite-code-guide/ · AI subscription prices & tools: https://shukaplanet.com
+💬 Invite-code relay page: https://xwdeshenghuo.github.io/muse-invite-code-guide/ · AI subscription prices & tools: https://shukaplanet.com/?utm_source=github&utm_medium=readme&utm_campaign=invite-guide
 
 # Meta Muse 注册教程（大陆实测）｜邀请码接力 + 48 小时兑换
 
@@ -66,6 +66,17 @@ Telegraph 图文版（TG 内打开更快）：https://telegra.ph/Meta-Muse-%E6%B
 - **兑换提示失败**：先查是不是超过 48 小时、码是否已被兑满 30 次、自己是不是已经兑换过（每个账号一生只能兑换 1 个码）。
 - **token 会过期吗**：官方没有说明邀请奖励会不会过期，别当成永久额度去规划。
 - **注册后能在国内网络用吗**：注册成功后回本地登录使用，网络要求以 App 实际提示为准。
+
+
+## AI 订阅价格参考（可选）
+
+注册完 Muse 后，如果还要对比 ChatGPT Plus / Claude Pro / Gemini 等 AI 订阅的公开报价与付款报错处理，可以看数卡星球的价格参考页（本仓库维护方同时维护该站，利益关系在此明示）：
+
+- [ChatGPT Plus 报价参考](https://shukaplanet.com/products/chatgpt-plus/?utm_source=github&utm_medium=readme&utm_campaign=invite-guide)
+- [Claude Pro 报价参考](https://shukaplanet.com/guide/claude-pro-price/?utm_source=github&utm_medium=readme&utm_campaign=invite-guide)
+- [Gemini Pro 报价参考](https://shukaplanet.com/guide/gemini-pro-price/?utm_source=github&utm_medium=readme&utm_campaign=invite-guide)
+
+说明：页面汇总第三方渠道公开标价样本并标注核价日期与样本口径；其中自营报价（2026-12-28 为 ¥128）仅是样本之一、不代表最低价，也不承诺绝对安全或永不封号。下单前请自行核对规格、质保与交付方式，以商家页面实时信息为准。邀请码接力本身免费互助，与上述价格页无关，不要向任何人购买邀请码。
 
 ## 更多
 
